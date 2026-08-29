@@ -2,6 +2,8 @@
 
 A computer game for the ATARI home computers by [Frederik Holst](http://www.phobotron.de/1KAtasciiBlaster.html)
 
+The file **EN/1KShooter_5_NTSC.asm** contains a fix for NTSC computers (shifting some code from the immediate VBI to a deferred VBI routine) proposed by Peter Dell (https://www.wudsn.com)
+
 DataMatrix (and related code in the game) by [Piotr Fusik](https://github.com/pfusik/datamatrix6502)
 
 [EN](https://github.com/TheMontezuma/1K-ATASCII-BLASTER/tree/master/EN) / [PL](https://github.com/TheMontezuma/1K-ATASCII-BLASTER/tree/master/PL) / [DE](https://github.com/TheMontezuma/1K-ATASCII-BLASTER/tree/master/DE) folders contain source code of the game (5 programming steps) with English / Polish / German comments
